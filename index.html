@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzi Contabilidade</title>
+
+    <style>
+        :root {
+            --cor1: #062D4C;
+            --cor2: #E0DFDB;
+            --cor3: #0A466F;
+            --corBotao: #ffffff; 
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--cor2);
+            color: var(--cor1);
+        }
+
+        /* HEADER */
+        header {
+            background: var(--cor1);
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header img {
+            height: 90px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(rgba(6,45,76,0.7), rgba(6,45,76,0.7)),
+                        url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80') center/cover;
+            padding: 140px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        .botao {
+            background: white;
+            color: var(--cor1);
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: var(--cor2);
+        }
+
+        /* SESSÕES */
+        section {
+            padding: 60px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .servicos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 30px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        /* CONTATO */
+        form {
+            max-width: 450px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        form input, form textarea {
+            margin-bottom: 15px;
+            padding: 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        form button {
+            padding: 14px;
+            background: var(--cor1);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: var(--cor3);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--cor1);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* BOTÕES LATERAIS */
+        .botoes-laterais {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 999;
+        }
+
+        .botoes-laterais a {
+            background: var(--corBotao);
+            color: var(--cor1);
+            padding: 12px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+            border: 1px solid var(--cor1);
+            transition: 0.3s;
+        }
+
+        .botoes-laterais a:hover {
+            background: var(--cor2);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="ChatGPT Image 5 de dez. de 2025, 00_32_23.png" alt="Logo Pizzi Contabilidade">
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Pizzi Contabilidade</h1>
+        <p>Soluções contábeis modernas, seguras e eficientes para sua empresa.</p>
+        <a href="#contato" class="botao">Fale Conosco</a>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <h2>Quem Somos</h2>
+        <p style="text-align:center; max-width:800px; margin:auto;">
+            Atuamos com excelência na contabilidade empresarial, oferecendo suporte completo em gestão fiscal, abertura de empresas (MEI E ME), planejamento tributário, consultoria e gestão financeira, com ferramentas próprias de análise.
+        </p>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+
+        <div class="servicos">
+            <div class="card">
+                <h3>Abertura de Empresas</h3>
+                <p>Todo o processo de forma simples, rápida e segura para você empreender sem burocracia.</p>
+            </div>
+
+            <div class="card">
+                <h3>Contabilidade Completa</h3>
+                <p>Escrituração, relatórios, apurações e tudo que sua empresa precisa para se manter regular.</p>
+            </div>
+
+            <div class="card">
+                <h3>Impostos e Obrigações</h3>
+                <p>Gerenciamento tributário com precisão, evitando multas e garantindo economia.</p>
+            </div>
+
+            <div class="card">
+                <h3>Consultoria Financeira</h3>
+                <p>Auxiliamos na tomada de decisões estratégicas para crescimento sustentável.</p>
+            </div>
+
+            <div class="card">
+                <h3>Orientação na Retirada de Lucros e Pró-labore da Empresa</h3>
+                <p>Soluções estratégicas para canalização do capital na empresa e retirada para a PF.</p>
+            </div>
+
+            <div class="card">
+                <h3>Análise e Projeção de Lucro</h3>
+                <p>Elaboramos relaórios financeiros projetando o curto, médio e longo prazo, com base em resultados apurados</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+
+        <form action="mailto:pedropizzi1998@gmail.com" method="POST" enctype="text/plain">
+            <input type="text" placeholder="Seu nome" name="nome" required>
+            <input type="email" placeholder="Seu e-mail" name="email" required>
+            <textarea rows="5" placeholder="Sua mensagem" name="mensagem" required></textarea>
+            <button>Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 — Pizzi Contabilidade  
+    </footer>
+
+    <!-- BOTÕES LATERAIS -->
+    <div class="botoes-laterais">
+        <a href="https://wa.me/5524999424564" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/pizzicontabilidade?utm_source=qr&igsh=OXc4eWoyODQzbWN2" target="_blank">Instagram</a>
+    </div>
+
+</body>
+</html>
